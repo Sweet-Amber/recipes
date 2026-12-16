@@ -1,0 +1,7 @@
+message : "if you use this software pls cite as per below"
+  author:
+family name: "brennan"
+  given name: "a-m"
+  title: "give it a title"
+  version: "v1"
+  doi: "10.5072/zenodo.663701"
