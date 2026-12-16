@@ -1,5 +1,6 @@
 # Guacamole
 # Ingredients
 # avocado
-# tomatoes
+# lime
+# salt
 ## Instructions
